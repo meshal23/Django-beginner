@@ -167,3 +167,42 @@
   {% load static %} (see index.html)
 - link your styles.css (see code index.html)
 - link the javascript files (see code index.html)
+
+## 12. Django Forms
+
+- django forms contains,
+
+  - ### validating inputs
+  - ### security
+    - csrf tokens this prevents malicious submission of forms
+  - ### you define once reuse anywhere
+  - ### customization
+
+- first create forms.py (this is the main file we're going to create our forms)
+- create ContactForm class and define fields (see the code)
+- create a method that handling sending an email once the form validated (see code)
+- go to views.py and create methods (see the code under contact form comment)
+- go to urls.py and add the form urls
+- now create the form files
+
+## 13. Authentication
+
+- django gives registration, login, logout functionalities
+- django.contrib.auth gives you the framework for authentication (it is by default implemented in your settings.py)
+- this section covered in Django_Authentication
+- first you start with user registration, before that go to settings.py and see django.contrib things on INSTALLED_APPS these are very important for authentication, add STATICFILESDIRS (see code in settings.py)
+- now create forms.py & create registration form (see code in forms.py)
+- views to handle user registration, login, logout (see in views.py)
+- then we view the home_view page only if the user is loggged in (see in views.py)
+- add protected view functionality (see in views.py)
+- create templates (see folder structure in templates folder)
+- create static folder structure
+- start with migration (python manage.py makemigrations after that do python manage.py migrate)
+- design registration.html
+- design login.html
+- design logout.html
+- design home.html
+- design protected.html
+- now set the urls ( create urls.py file in your application then set up this urls.py into the main urls.py)
+- set up our manually created urls.py
+- go to settings.py to configure something after redirect to page after we log in (see settings.py)

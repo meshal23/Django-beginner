@@ -8,3 +8,8 @@ dependencies = [
     "django>=6.0.3",
     "ipython>=9.11.0",
 ]
+
+[tool.uv.workspace]
+members = [
+    "Django_Authentication",
+]

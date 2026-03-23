@@ -1,4 +1,4 @@
 document.addEventListener("DOMContentLoaded", function () {
   console.log("Page loaded!");
-  alert("Hello Django");
+  alert("Hello Djangooo");
 });
